@@ -1,143 +1,349 @@
+
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <div class="ParteArriba">
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <link rel="icon" type="image/png" href="fotos/icono.png" sizes="32x32" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <p>
-        _____________<br />| <strong>contacto</strong> |<br />‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-      </p>
-      <p>
-        <strong
-          >☏ Teléfono: 641 12 28 95<br />✉ Correo Electrónico:
-          lavanderiaoselhigiensec@gmail.com<br />𖡡 C/ Fernanda Santamaría
-          n°71<br />Elche, Alicante - 03204</strong
-        >
-      </p>
-    </div>
+    <title>Lavandería Osel | Lavandería y Tintorería en Elche</title>
 
-    <div class="Panel">
-      <title>Lavandería Osel</title>
-      <link rel="stylesheet" href="M.css" />
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap"
-        rel="stylesheet"
-      />
-    </div>
-  </head>
+    <link rel="icon" type="image/png" href="fotos/icono.png" sizes="32x32">
+    <link rel="stylesheet" href="M.css">
 
-  <body>
-    <!-- Avisos 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- AVISO DE NAVIDAD -->
     <div class="aviso-vacaciones">
-      <div class="aviso-texto">
-          ⚠️ AVISO: Permaneceremos cerrados por las tardes todo este mes. Volveremos a atenderles de tardes a partir del 1 de Septiembre.
-           Gracias por su comprensión. ⚠️
-      </div>
+        <div class="aviso-texto">
+            ⚠️ AVISO: Tenemos un nuevo horario de Navidad, consúltalo. ⚠️
+        </div>
     </div>
-    -->
-    
+
+    <!-- CABECERA Y PORTADA -->
     <header class="mediopanel">
-      <h1><strong>Lavanderia Osel</strong></h1>
-      <p>Servicio de lavandería y tintorería</p>
-      <a class="btn-wsp" href="https://wa.me/641122895" target="_blank"
-        >Envíanos un WhatsApp</a
-      >
-      <a
-        class="btn-mail"
-        href="https://mail.google.com/mail/?view=cm&fs=1&to=lavanderiaoselhigiensec@gmail.com&su=Consulta%20enviada&body=Hola,%20me%20gustaría%20obtener%20más%20información%20sobre..."
-        >Envíanos un Mail</a
-      >
-      <a href="#servicios" class="btn-servicios">Ver nuestros servicios</a>
+
+        <nav class="barra-superior">
+            <a href="#" class="logo-texto">LAVANDERÍA <strong>OSEL</strong></a>
+
+            <a href="#HorarioNavidad" class="enlace-horario">
+                Horario de Navidad
+            </a>
+        </nav>
+
+        <div class="hero-contenido">
+            <span class="etiqueta-hero">LAVANDERÍA Y TINTORERÍA EN ELCHE</span>
+
+            <h1>Tu ropa, en las mejores manos.</h1>
+
+            <p>
+                Cuidamos de tus prendas con profesionalidad,
+                calidad y un trato cercano.
+            </p>
+
+            <div class="hero-botones">
+                <a href="#servicios" class="btn-servicios">
+                    Descubre nuestros servicios
+                </a>
+
+                <a href="#ubicacion" class="btn-ubicacion">
+                    Cómo llegar
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-indicador">
+            <span>Descubre Lavandería Osel</span>
+            <span>↓</span>
+        </div>
+
     </header>
 
-    <section class="contenedol">
-      <div class="info">
-        <h1>Quiénes Somos</h1>
-        <p>
-          <strong>¡Bienvenidos a nuestra tintorería y lavandería!</strong>
-          <br /><br />
-          Nos encargamos de que tu ropa luzca como nueva. <br /><br />
-          Ofrecemos servicios de limpieza en seco para prendas delicadas, lavado
-          y planchado en agua para tus prendas cotidianas, y limpieza de
-          alfombras. Además, contamos con servicio a domicilio para tu
-          comodidad. ¡No te preocupes por cargar con tus prendas sucias,
-          nosotros las recogemos y las entregamos limpias y planchadas en tu
-          hogar!<br /><br />
-          Realizamos trabajos de limpieza y cuidado de mantelería, toallas y
-          sábanas para su negocio. Garantizamos un servicio de calidad, rapidez
-          y un trato amable y personalizado. ¡Visítanos y comprueba por ti mismo
-          la diferencia en el cuidado de tus prendas!<br /><br />
-        </p>
-        <h3>¡Te esperamos en nuestra tintorería y lavandería!</h3>
-      </div>
-      <div class="FotosLavanderia">
-        <img src="fotos/Tienda general.jpeg" alt="Imagen general" />
-      </div>
-    </section>
+    <main>
 
-    <section class="Serv">
-      <div class="servicios" id="servicios">
-        <h2>¿Por qué elegirnos?</h2>
-        <strong
-          ><p>Ofrecemos: <br /></p>
-          <ul>
-            <li>Planchado de prendas</li>
-            <li>Lavado y desmanchado de ropa</li>
-            <li>Lavado en máquina de seco</li>
-            <li>Recogida de habitaciones para hoteles</li>
-            <li>Lavado y desmanchado de batas para laboratorios</li>
-            <li>Lavado y desmanchado de toallas para Peluquerias</li>
-            <li>Lavado y desmanchado de alfombras</li>
-            <li>Lavado y desmanchado de Vestidos de Novia</li>
-<li>Ofrecemos servicio a domicilio <strong>a partir de 5€</strong></li>
-          </ul></strong
-        >
-      </div>
+        <!-- QUIÉNES SOMOS -->
+        <section class="contenedol seccion">
 
-      <div class="fotos">
-        <img src="fotos/Cartel.jpeg" alt="foto4" />
-        <img src="fotos/Ofrecemos.jpeg" alt="foto5" />
-        <img src="fotos/Toallas.jpeg" alt="foto6" />
-        <img src="fotos/Alfombras Imágen.jpeg" alt="foto9" />
-        <img src="fotos/Maquina de Seco.jpeg" alt="foto10" />
-        <img src="fotos/Ropa Comunión.jpeg" alt="foto11" />
-      </div>
-    </section>
+            <div class="info">
+                <span class="subtitulo">CONÓCENOS</span>
 
-    <section class="ubicacion">
-      <br />
-      <h2>Ubicación</h2>
-      <p>C/ Fernanda Santamaría n°71 | Elche, Alicante - 03204</p>
-      <iframe
-        src="https://www.google.com/maps?q=Fernanda+Santamaria+71&output=embed"
-        width="100%"
-        height="250"
-        frameborder="0"
-        allowfullscreen
-      ></iframe>
-    </section>
+                <h2>Quiénes somos</h2>
 
-    <section class="op">
-      <div class="opiniones">
-        <h2>Opiniones</h2>
-        <!-- Elfsight Google Reviews | Untitled Google Reviews -->
-        <script
-          src="https://static.elfsight.com/platform/platform.js"
-          async
-        ></script>
-        <div
-          class="elfsight-app-62dbb5b4-d9f2-49ed-95e9-1d2cf7462dee"
-          data-elfsight-app-lazy
-        ></div>
-      </div>
-    </section>
+                <p>
+                    <strong>¡Bienvenidos a nuestra tintorería y lavandería!</strong>
+                    <br><br>
 
+                    Nos encargamos de que tu ropa luzca como nueva.
+                    <br><br>
+
+                    Ofrecemos servicios de limpieza en seco para prendas delicadas,
+                    lavado y planchado en agua para tus prendas cotidianas, y
+                    limpieza de alfombras. Además, contamos con servicio a domicilio
+                    para tu comodidad. ¡No te preocupes por cargar con tus prendas
+                    sucias, nosotros las recogemos y las entregamos limpias y
+                    planchadas en tu hogar!
+                    <br><br>
+
+                    Realizamos trabajos de limpieza y cuidado de mantelería,
+                    toallas y sábanas para su negocio. Garantizamos un servicio
+                    de calidad, rapidez y un trato amable y personalizado.
+                    ¡Visítanos y comprueba por ti mismo la diferencia en el
+                    cuidado de tus prendas!
+                </p>
+
+                <h3>¡Te esperamos en nuestra tintorería y lavandería!</h3>
+
+                <a href="#ubicacion" class="enlace-seccion">
+                    Ven a conocernos →
+                </a>
+            </div>
+
+            <div class="FotosLavanderia">
+                <img
+                    src="fotos/Tienda general.jpeg"
+                    alt="Interior de Lavandería Osel"
+                    loading="lazy"
+                >
+                <div class="foto-etiqueta">
+                    <strong>Lavandería Osel</strong>
+                    <span>Tu lavandería de confianza en Elche</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="Serv seccion" id="servicios">
+
+            <div class="cabecera-seccion">
+                <span class="subtitulo">LO QUE HACEMOS</span>
+                <h2>¿Por qué elegirnos?</h2>
+                <p>
+                    Cuidamos cada prenda para ofrecerte el mejor resultado.
+                    Descubre todo lo que podemos hacer por ti.
+                </p>
+            </div>
+
+            <div class="servicios-contenido">
+
+                <div class="servicios">
+                    <h3>Nuestros servicios</h3>
+
+                    <p>
+                        Trabajamos para ofrecerte soluciones de limpieza
+                        y cuidado para tus prendas y textiles.
+                    </p>
+
+                    <ul>
+                        <li>Planchado de prendas</li>
+                        <li>Lavado y desmanchado de ropa</li>
+                        <li>Lavado en máquina de seco</li>
+                        <li>Recogida de habitaciones para hoteles</li>
+                        <li>Lavado y desmanchado de batas para laboratorios</li>
+                        <li>Lavado y desmanchado de toallas para peluquerías</li>
+                        <li>Lavado y desmanchado de alfombras</li>
+                        <li>Lavado y desmanchado de vestidos de novia</li>
+                        <li>Servicio a domicilio <strong>a partir de 5 €</strong></li>
+                    </ul>
+
+                    <a href="#ubicacion" class="btn-servicios">
+                        Encuéntranos
+                    </a>
+                </div>
+
+                <div class="fotos">
+
+                    <article class="tarjeta-foto tarjeta-grande">
+                        <img src="fotos/Cartel.jpeg" alt="Cartel de Lavandería Osel" loading="lazy">
+                        <div class="foto-overlay">
+                            <span>Nuestro establecimiento</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-foto">
+                        <img src="fotos/Ofrecemos.jpeg" alt="Servicios de Lavandería Osel" loading="lazy">
+                        <div class="foto-overlay">
+                            <span>Calidad y confianza</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-foto">
+                        <img src="fotos/Toallas.jpeg" alt="Servicio de limpieza de toallas" loading="lazy">
+                        <div class="foto-overlay">
+                            <span>Cuidado de textiles</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-foto">
+                        <img src="fotos/Alfombras Imágen.jpeg" alt="Limpieza de alfombras" loading="lazy">
+                        <div class="foto-overlay">
+                            <span>Limpieza de alfombras</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-foto">
+                        <img src="fotos/Maquina de Seco.jpeg" alt="Máquina de limpieza en seco" loading="lazy">
+                        <div class="foto-overlay">
+                            <span>Limpieza en seco</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-foto">
+                        <img src="fotos/Ropa Comunión.jpeg" alt="Limpieza de ropa de comunión" loading="lazy">
+                        <div class="foto-overlay">
+                            <span>Prendas especiales</span>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- HORARIO DE NAVIDAD -->
+        <section class="seccion horario-seccion" id="HorarioNavidad">
+
+            <div class="horario-navidad">
+
+                <span class="subtitulo">INFORMACIÓN IMPORTANTE</span>
+
+                <h2>Horario de Navidad 🎄</h2>
+
+                <p>
+                    Durante las fechas navideñas, nuestro horario al cliente
+                    será el siguiente:
+                </p>
+
+                <ul>
+                    <li>25 de diciembre: <strong>Cerrado</strong></li>
+                    <li>26 de diciembre: <strong>Cerrado</strong></li>
+                    <li>29 de diciembre: <strong>Cerrado</strong></li>
+                    <li>1 de enero: <strong>Cerrado</strong></li>
+                    <li>2 de enero: <strong>Cerrado</strong></li>
+                    <li>6 de enero: <strong>Cerrado</strong></li>
+                    <li class="horario-especial">
+                        24 y 31 de diciembre:
+                        <strong>Media jornada (9:30 a 13:30)</strong>
+                    </li>
+                </ul>
+
+                <p class="despedida-navidad">
+                    Agradecemos su comprensión y les deseamos unas felices fiestas.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- UBICACIÓN -->
+        <section class="ubicacion seccion" id="ubicacion">
+
+            <div class="cabecera-seccion">
+                <span class="subtitulo">ESTAMOS CERCA DE TI</span>
+                <h2>Ven a visitarnos</h2>
+
+                <p>
+                    Nos encontrarás en C/ Fernanda Santamaría nº71,
+                    Elche, Alicante - 03204.
+                </p>
+            </div>
+
+            <div class="mapa-contenedor">
+                <iframe
+                    src="https://www.google.com/maps?q=Fernanda+Santamaria+71&output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación de Lavandería Osel en Elche">
+                </iframe>
+            </div>
+
+        </section>
+
+        <!-- OPINIONES -->
+        <section class="op seccion">
+
+            <div class="opiniones">
+                <div class="cabecera-seccion">
+                    <span class="subtitulo">VUESTRA OPINIÓN CUENTA</span>
+                    <h2>¿Qué opinan nuestros clientes?</h2>
+                    <p>
+                        Descubre las experiencias de quienes ya confían en nosotros.
+                    </p>
+                </div>
+
+                <script
+                    src="https://static.elfsight.com/platform/platform.js"
+                    async>
+                </script>
+
+                <div
+                    class="elfsight-app-62dbb5b4-d9f2-49ed-95e9-1d2cf7462dee"
+                    data-elfsight-app-lazy>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- CONTACTO FLOTANTE -->
+    <details class="contacto-flotante">
+
+        <summary aria-label="Abrir opciones de contacto">
+            <span class="icono-abrir">✉</span>
+            <span class="icono-cerrar">×</span>
+        </summary>
+
+        <div class="contacto-opciones">
+
+            <a
+                href="https://wa.me/641122895"
+                class="contacto-opcion whatsapp"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>Contactar por WhatsApp</span>
+                <span>💬</span>
+            </a>
+
+            <a
+                href="mailto:lavanderiaoselhigiensec@gmail.com"
+                class="contacto-opcion correo">
+                <span>Enviar un correo</span>
+                <span>✉️</span>
+            </a>
+
+        </div>
+
+    </details>
+
+    <!-- PIE DE PÁGINA -->
     <footer>
-      <p>&copy; 2025 Lavandería Osel</p>
+        <div class="footer-contenido">
+            <div>
+                <h3>Lavandería Osel</h3>
+                <p>Servicio de lavandería y tintorería en Elche.</p>
+            </div>
+
+            <div class="footer-contacto">
+                <p>☎ 641 12 28 95</p>
+                <p>✉ lavanderiaoselhigiensec@gmail.com</p>
+                <p>⌖ C/ Fernanda Santamaría nº71, Elche</p>
+            </div>
+        </div>
+
+        <div class="footer-final">
+            <p>&copy; 2025 Lavandería Osel. Todos los derechos reservados.</p>
+        </div>
     </footer>
-  </body>
+
+</body>
 </html>
